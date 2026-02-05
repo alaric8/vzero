@@ -1,0 +1,19 @@
+{
+      "include": [
+            "src/**/*.ts",
+            "bin/**/*.ts"
+      ],
+      "compilerOptions": {
+            "target": "es2017",
+            "module": "es2022",
+            "moduleResolution": "bundler",
+            "esModuleInterop": true,
+            "isolatedModules": true,
+            "declaration": true,
+            "sourceMap": true,
+            "noImplicitOverride": true,
+            "noUnusedLocals": true,
+            "resolveJsonModule": true
+      }
+      
+}

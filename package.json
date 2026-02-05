@@ -1,0 +1,41 @@
+{
+  "name": "vzero",
+  "version": "1.0.4",
+  "description": "",
+  "main": "dist/index.mjs",
+  "type": "module",
+  "bin": "dist/bin/cli.mjs",
+  "files": [
+    "dist",
+    "index.html"
+  ],
+  "exports": {
+    ".": {
+      "default": "./dist/index.mjs",
+      "types": "./dist/index.d.mts"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "alaric <alaric851@gmail.com> (http://bing.com)",
+  "license": "MIT",
+  "packageManager": "pnpm@10.23.0",
+  "devDependencies": {
+    "@types/node": "^25.2.1",
+    "@vitejs/plugin-vue": "^6.0.4",
+    "tsdown": "^0.20.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-routerblock": "^1.0.8",
+    "vite-plugin-vue-devtools": "^8.0.5"
+  },
+  "peerDependencies": {
+    "@vitejs/plugin-vue": "^6.0.4",
+    "vite": "^7.3.1",
+    "vite-plugin-routerblock": "^1.0.8",
+    "vite-plugin-vue-devtools": "^8.0.5"
+  }
+}
